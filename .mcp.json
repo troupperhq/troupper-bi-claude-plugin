@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "troupper-bi": {
+      "type": "http",
+      "url": "https://bi.troupper.com/api/mcp"
+    }
+  }
+}
