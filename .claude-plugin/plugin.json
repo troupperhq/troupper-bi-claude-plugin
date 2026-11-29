@@ -1,0 +1,19 @@
+{
+  "name": "troupper-bi",
+  "version": "1.0.0",
+  "description": "Query datasets, dashboards and KPIs in Troupper BI with OAuth and the connected user's tenant permissions.",
+  "author": {
+    "name": "Troupper LLC",
+    "url": "https://troupper.com"
+  },
+  "homepage": "https://troupper.com/productos/troupper-bi",
+  "license": "MIT",
+  "keywords": [
+    "business-intelligence",
+    "analytics",
+    "dashboards",
+    "kpis",
+    "datasets"
+  ],
+  "repository": "https://github.com/troupperhq/troupper-bi-claude-plugin"
+}
