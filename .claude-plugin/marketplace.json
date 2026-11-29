@@ -1,0 +1,17 @@
+{
+  "name": "troupper",
+  "owner": {
+    "name": "Troupper LLC",
+    "url": "https://troupper.com"
+  },
+  "plugins": [
+    {
+      "name": "troupper-bi",
+      "source": "./",
+      "description": "Query datasets, dashboards and KPIs in Troupper BI with OAuth and the connected user's tenant permissions."
+    }
+  ],
+  "metadata": {
+    "description": "Troupper plugins for Claude."
+  }
+}
